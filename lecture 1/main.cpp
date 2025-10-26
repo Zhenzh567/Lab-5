@@ -19,7 +19,7 @@ void Lab_1(double first_edge,double second_edge){
     double minimum = std::numeric_limits<double>::lowest();
     double maximum = std::numeric_limits<double>::max();
     std::cout<<"double,involve "<<k<<"bite(s),min = "<<minimum<<" ,max = "<<maximum<<"\n";
-    double mini2 = std::numeric_limits<int>::min();
+    double mini2 = std::numeric_limits<int>::lowest();
     double maxi2 = std::numeric_limits<int>::max();
     std::cout << "int,involve " << k << "bite(s),min = " << mini2 << " ,max = " << maxi2;
 
